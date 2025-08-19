@@ -1,18 +1,22 @@
-# Water-Reminder
+Water-Reminder
+Water-Reminder is a simple and effective app that helps you stay healthy by keeping track of your daily water intake. If you are too busy to remember to drink water regularly, this app will remind you and guide you. By selecting your gender and entering your weight, the app calculates the optimal amount of water you should drink each day. You can track your drinking history, monitor your progress, and unlock achievements as you reach your goals.
+Tools
 
-###  Water-Reminderr, a great application that take care of your health.If you're too busy to remember having to drink enough and regularly, don't worry, there's "Water-Reminder" to help you solve that problem.Drink water reminder is an application with main function is to help us keep water tracker we need to replenish and water drinking reminder in time. Users only need to  select a gender and enter a weight number, it will help you calculate how much water should you drink per day. You can also tracker water history, reach your daily goal to open the respective achievements, 
+Android Studio
 
+Features
 
-# Tools 
-- Android Studio
+Clean, user-friendly interface.
 
-# Functionalities
-- Easy to use, beautiful interface.
-- Based on gender, weight will let you know how much water should drink a day.
-- Human body graphics to drinking water tracker
-- Diverse menu of nearly 20 different drinks.
-- Can choose the amount of water each time.
-- Smart reminder: time mode go to bed so you don't get drink water reminder.
+Personalized daily water intake calculation based on gender and weight.
+
+Visual body graphic for tracking water consumption.
+
+A menu of nearly 20 different drink options.
+
+Flexible portion sizes to log water intake accurately.
+
+Smart reminders that avoid disturbing you during bedtime.
 
 <div>
  <img src="https://user-images.githubusercontent.com/89068106/145699681-a94d1578-6466-42ff-814b-ff0ac858b787.jpeg" width=270 height=480>
